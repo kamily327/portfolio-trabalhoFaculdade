@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio - Kamily reis</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="dark-mode">
+    <header class="navbar">
+        <div class="logo">KamilyDev</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#sobre">Sobre mim</a></li>
+                <li><a href="#formacao">Formação</a></li>
+                <li><a href="#portfolio">Portfólio</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+        <button id="theme-toggle" class="btn-theme">
+            <span class="lua">🌙</span>
+            <span class="sol">☀️</span>
+        </button>
+    </header>
+
+    <main>
+        <section id="sobre" class="section">
+            <div class="container">
+                <h2>Sobre Mim</h2>
+                <p>Olá! Meu nome é Kamily Vitória, sou estudante de Engenharia de Software e desenvolvedora com foco em
+                    Front-End.</p>
+                <p>Tenho grande interesse em criar interfaces modernas, funcionais e otimizadas. No meu tempo livre,
+                    gosto de programar novos projetos, jogar Counter-Strike 2 e customizar sistemas Linux.</p>
+            </div>
+        </section>
+
+
+        <section id="formacao" class="section">
+
+            <div class="container">
+                <h2>Formação Acadêmica & Cursos</h2>
+                <div class="card">
+                    <h3>Engenharia de Software</h3>
+                    <p><strong>Centro Universitário Internacional (UNINTER)</strong></p>
+                    <p>Graduação em andamento (Previsão de conclusão: 2029)</p>
+                </div>
+
+                <div class="card">
+                    <h3>Tecnologias e Competências</h3>
+                    <p><strong>Hard Skills (Tecnologias & Ferramentas):</strong></p>
+                    <div class="tech-badges">
+                        <span class="badge">HTML5</span>
+                        <span class="badge">CSS3 (Vanilla)</span>
+                        <span class="badge">Tailwind CSS</span>
+                        <span class="badge">JavaScript (ES6+)</span>
+                        <span class="badge">PHP</span>
+                        <span class="badge">Python</span>
+                        <span class="badge">MySQL / MariaDB</span>
+                        <span class="badge">Git & GitHub</span>
+                    </div>
+
+                    <p style="margin-top: 20px;"><strong>Conceitos & Práticas:</strong></p>
+                    <div class="tech-badges">
+                        <span class="badge">Lógica de Programação</span>
+                        <span class="badge">Design Responsivo</span>
+                        <span class="badge">Modelagem de Banco de Dados</span>
+                        <span class="badge">Engenharia de Software (Graduação)</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+
+      <section id="portfolio" class="section">
+    <div class="container">
+        <h2>Meu Portfólio</h2>
+        <p>Abaixo estão alguns dos projetos que desenvolvi ao longo dos meus estudos:</p>
+        
+        <div class="portfolio-grid">
+            
+            <div class="project-card">
+                <h3>Move+ Academia</h3>
+                <p>Landing page institucional completa desenvolvida com Tailwind CSS e JavaScript Vanilla, aplicando conceitos de design responsivo Mobile-First.</p>
+                <a href="https://github.com/kamily327/gym-move.git" target="_blank" class="btn-link">Ver no GitHub</a>
+            </div>
+
+            <div class="project-card">
+                <h3>TodoList (React & LocalStorage)</h3>
+                <p>Aplicação de lista de tarefas desenvolvida em React com armazenamento persistente no navegador. Foco no estudo prático de Hooks (useState, useEffect) e renderização condicional.</p>
+                <a href="https://github.com/kamily327/Lista-de-Tarefa-React.git" target="_blank" class="btn-link">Ver no GitHub</a>
+            </div>
+
+            <div class="project-card">
+                <h3>Portfólio Pessoal</h3>
+                <p>Meu primeiro hub centralizado de projetos e apresentação profissional publicado na internet utilizando Vercel.</p>
+                <a href="https://github.com/kamily327/portfolio-kamily.git" target="_blank" class="btn-link">Ver no GitHub</a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+        <section id="contato" class="section">
+            <div class="container">
+                <h2>Contato</h2>
+                <form id="contact-form" class="contact-form">
+                    <div class="form-group">
+                        <label for="nome">Nome:</label>
+                        <input type="text" id="nome" name="nome" placeholder="Seu nome completo">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">E-mail:</label>
+                        <input type="text" id="email" name="email" placeholder="Ex: seuemail@gmail.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="mensagem">Mensagem:</label>
+                        <textarea id="mensagem" name="mensagem" rows="5"
+                            placeholder="Digite sua mensagem aqui..."></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">Enviar Mensagem</button>
+                </form>
+                <div id="form-message" class="hidden-message"></div>
+            </div>
+
+    </main>
+
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
